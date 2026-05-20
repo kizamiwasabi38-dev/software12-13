@@ -1,3 +1,4 @@
+//2年後期の講義、プログラミング3の課題の抜粋
 #include <stdio.h>
 
 struct xyz{		
